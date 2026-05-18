@@ -1,0 +1,49 @@
+# Core
+Django
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+django-filter
+django-cors-headers
+
+# Database
+psycopg2-binary
+dj-database-url
+
+# Cache / Queue
+redis
+celery
+django-celery-beat
+django-celery-results
+
+# WebSockets
+channels
+channels-redis
+daphne
+
+# Storage
+django-storages
+cloudinary
+Pillow
+
+# Payments
+stripe
+
+# Auth
+social-auth-app-django
+PyJWT
+
+# Utilities
+python-decouple
+gunicorn
+whitenoise
+django-ratelimit
+python-slugify
+django-extensions
+
+# Testing
+pytest
+pytest-django
+factory-boy
+Faker
+coverage

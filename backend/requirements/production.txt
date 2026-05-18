@@ -1,0 +1,5 @@
+-r base.txt
+
+sentry-sdk
+django-health-check
+uvicorn
